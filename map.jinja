@@ -1,0 +1,11 @@
+{% if grains['os_family'] == 'Debian' %}
+{% set cfg = {
+  'test_file': '/tmp/dummy-formula.txt'
+} %}
+{% else %}
+{% set cfg = {
+  'test_file': '/tmp/dummy-formula.txt'
+} %}
+{% endif %}
+
+{{ cfg }}
